@@ -1,0 +1,13 @@
+# Framework web
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+
+# Conexión a MySQL
+PyMySQL==1.1.1
+
+# Seguridad: hash de contraseñas y tokens JWT
+bcrypt==4.1.3
+PyJWT==2.8.0
+
+# Carga de variables desde `.env`
+python-dotenv==1.0.1
